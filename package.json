@@ -1,0 +1,16 @@
+{
+  "name": "blast-reset",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "model": "node --max-old-space-size=8192 src/ueexport.js",
+    "mesh": "node --max-old-space-size=8192 src/export.js"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}
