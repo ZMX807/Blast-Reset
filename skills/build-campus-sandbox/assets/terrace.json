@@ -1,0 +1,13 @@
+{
+  "name": "青穹学园",
+  "seed": 57,
+  "palette": "jade",
+  "trees": 118,
+  "buildings": [
+    {"id":"main","label":"云舒楼","x":401,"z":222,"w":129,"d":44,"floors":4},
+    {"id":"art","label":"绘光楼","x":271,"z":196,"w":75,"d":87,"floors":3},
+    {"id":"library","label":"书院","x":500,"z":101,"w":115,"d":59,"floors":6},
+    {"id":"hall","label":"栖霞厅","x":318,"z":98,"w":131,"d":41,"floors":2},
+    {"id":"gym","label":"跃动馆","x":553,"z":230,"w":68,"d":78,"floors":3}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "星岚书院",
+  "seed": 8617,
+  "palette": "harbor",
+  "trees": 165,
+  "buildings": [
+    {"id": "main",    "label": "明川楼", "x": 414, "z": 251, "w": 128, "d": 35, "floors": 6},
+    {"id": "library", "label": "图书馆", "x": 266, "z": 231, "w":  82, "d": 55, "floors": 4},
+    {"id": "art",     "label": "艺术馆", "x": 554, "z": 232, "w":  78, "d": 52, "floors": 4},
+    {"id": "hall",    "label": "风味厅", "x": 413, "z":  88, "w": 110, "d": 53, "floors": 3},
+    {"id": "west",    "label": "望舒楼", "x": 268, "z":  81, "w":  92, "d": 33, "floors": 5},
+    {"id": "east",    "label": "朝阳楼", "x": 554, "z":  80, "w":  88, "d": 32, "floors": 5},
+    {"id": "middle",  "label": "思源楼", "x": 411, "z": 169, "w": 140, "d": 33, "floors": 5},
+    {"id": "annex",   "label": "创客坊", "x": 270, "z": 153, "w":  80, "d": 36, "floors": 3},
+    {"id": "gym",     "label": "体育馆", "x": 554, "z": 149, "w":  81, "d": 47, "floors": 3}
+  ]
+}
