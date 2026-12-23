@@ -1,0 +1,4 @@
+interface:
+  display_name: "虚拟校园破碎沙盘"
+  short_description: "从校园草图生成可游玩的虚幻引擎沙盘，支持自由漫游、动态破碎和复原"
+  default_prompt: "用 $build-campus-sandbox 帮我生成一座虚构校园，制作能自由漫游、动态破碎和复原的 UE 5.9 小游戏。"
